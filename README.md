@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/Sozo-Desktop](https://github.com/MarshMeadow/Sozo-Desktop)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # sozodesktop
 
 A new Flutter project.
